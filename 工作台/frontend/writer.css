@@ -1,0 +1,9 @@
+.pl .editor .draftTitle,.pl .editor .draftTags,.pl .editor textarea{width:100%;border:0;outline:0;padding:22px 30px;border-radius:0}
+.pl .editor .draftTitle{font-size:27px;font-weight:bold;padding-bottom:6px}
+.pl .editor .draftTags{font-size:14px;padding-top:10px;color:var(--gold)}
+.pl .format{background:var(--wash);padding:9px 24px;gap:20px;font-size:14px;border-block:1px solid var(--line)}
+.pl .format select{padding:5px 9px;margin-left:auto;font-size:13px}
+.split{display:grid;grid-template-columns:1fr 1fr}.pl .editor textarea,.pl .editor article{display:block;line-height:1.9;height:54vh;min-height:340px;resize:none;padding:24px 30px;overflow:auto;font-size:17px;min-width:0}
+.pl .editor article{border-left:1px solid var(--line);overflow-wrap:anywhere}.pl .editor article h2{margin:14px 0}.editor>small{border-top:1px solid var(--line);padding:10px 24px}
+.pl .drop input[hidden]{display:none}.pl .drop{cursor:pointer}.pl .details small{overflow-wrap:anywhere}
+@media(max-width:840px){.split{grid-template-columns:1fr}.pl .editor textarea,.pl .editor article{padding:16px;height:44vh}.pl .format{gap:12px}.pl .editor article{border-top:1px solid var(--line)}}

@@ -1,0 +1,141 @@
+﻿基金,代码,名称,类别,占净资产%,公司
+SOXX,AVGO,AVGOBroadcom Inc. Common Stock,Equity,9.127724593999146,AVGO
+SOXX,AMD,AMDAdvanced Micro Devices,Equity,9.068620599169702,AMD
+SOXX,MU,"MUMicron Technology, Inc.",Equity,7.756256803488965,MU
+SOXX,INTC,INTCIntel Corp,Equity,6.236193241271489,INTC
+SOXX,NVDA,NVDANvidia Corp,Equity,5.9586397168180305,NVDA
+SOXX,TXN,TXNTexas Instruments Incorporated,Equity,5.416669359364727,TXN
+SOXX,ADI,"ADIAnalog Devices, Inc.",Equity,4.742798510640752,ADI
+SOXX,QCOM,QCOMQualcomm Inc,Equity,4.669250077112171,QCOM
+SOXX,NXPI,NXPINXP Semiconductors N.V.,Equity,4.531843830286545,NXPI
+SOXX,MPWR,"MPWRMonolithic Power Systems, Inc.",Equity,4.427219864786132,MPWR
+SOXX,KLAC,KLACKLA Corporation Common Stock,Equity,4.067929598989393,KLAC
+SOXX,MRVL,"MRVLMarvell Technology, Inc. Common Stock",Equity,3.59292612000197,MRVL
+SOXX,AMAT,AMATApplied Materials Inc,Equity,3.392941429204202,AMAT
+SOXX,TSM,TSMTaiwan Semiconductor Manufacturing Company Ltd.,Equity,3.1295470024857828,TSM
+SOXX,LRCX,LRCXLam Research Corp,Equity,3.0905185104658104,LRCX
+SOXX,SKHY,SKHYSK hynix Inc. American Depositary Shares,Equity,3.035291155939298,SKHY
+SOXX,TER,"TERTeradyne, Inc. Common Stock",Equity,2.3767808819379073,TER
+SOXX,MCHP,MCHPMicrochip Technology Inc,Equity,2.2098441853854833,MCHP
+SOXX,ALAB,"ALABAstera Labs, Inc. Common Stock",Equity,1.8485159345406097,ALAB
+SOXX,ON,ONON Semiconductor Corp,Equity,1.727230815693514,ON
+SOXX,ENTG,ENTGEntegris Inc,Equity,1.4808779275303485,ENTG
+SOXX,ASML,ASMLASML Holding NV,Equity,1.4737725746154653,ASML
+SOXX,MTSI,"MTSIMACOM Technology Solutions Holdings, Inc",Equity,1.1201197814585664,MTSI
+SOXX,CRDO,CRDOCredo Technology Group Holding Ltd Ordinary Shares,Equity,1.0618017156838988,CRDO
+SOXX,CBRS,CBRSCerebras Systems Inc. Class A Common Stock,Equity,1.0311101869981156,CBRS
+SOXX,TSEM,TSEMTOWER SEMICONDUCTOR,Equity,0.9235032454719637,TSEM
+SOXX,ASX,"ASXASE Technology Holding Co., Ltd.",Equity,0.9177978098090993,ASX
+SOXX,UMC,UMCUnited Microelectronic Corp.,Equity,0.5295413790831368,UMC
+SOXX,STM,STMSTMicroelectronics N.V.,Equity,0.45342780991279585,STM
+SOXX,ARM,ARMArm Holdings plc American Depositary Shares,Equity,0.38256975057945175,ARM
+SOXX,,USD CASH,Cash,0.17452669140859434,
+SOXX,,BLK CSH FND TREASURY SL AGENCY,Cash,0.03061066670373945,
+SOXX,,CASH COLLATERAL USD WFFUT,Cash,0.013598229163196453,
+SOXX,,EMINI TECHNOLOGY SELECT SECTOR DEC,Derivative,0.0,
+QQQ,AAPL,AAPLApple Inc.,Equity,8.843636,AAPL
+QQQ,MSFT,MSFTMicrosoft Corp,Equity,5.819782,MSFT
+QQQ,NVDA,NVDANvidia Corp,Equity,5.381557,NVDA
+QQQ,AMZN,AMZNAmazon.Com Inc,Equity,4.783781,AMZN
+QQQ,MU,"MUMicron Technology, Inc.",Equity,3.927622,MU
+QQQ,META,"METAMeta Platforms, Inc. Class A Common Stock",Equity,3.426886,META
+QQQ,AMD,AMDAdvanced Micro Devices,Equity,3.259024,AMD
+QQQ,TSLA,"TSLATesla, Inc. Common Stock",Equity,3.243369,TSLA
+QQQ,WMT,WMTWalmart Inc. Common Stock,Equity,2.969496,WMT
+QQQ,SPCX,SPCXSpace Exploration Technologies Corp. Class A Common Stock,Equity,2.926257,SPCX
+QQQ,GOOGL,GOOGLAlphabet Inc. Class A Common Stock,Equity,2.834814,GOOG
+QQQ,AVGO,AVGOBroadcom Inc. Common Stock,Equity,2.724465,AVGO
+QQQ,GOOG,GOOGAlphabet Inc. Class C Capital Stock,Equity,2.634377,GOOG
+QQQ,COST,COSTCostco Wholesale Corp,Equity,2.317015,COST
+QQQ,CSCO,"CSCOCisco Systems, Inc. Common Stock (DE)",Equity,2.241706,CSCO
+QQQ,PLTR,PLTRPalantir Technologies Inc. Class A Common Stock,Equity,2.038903,PLTR
+QQQ,PANW,"PANWPalo Alto Networks, Inc. Common Stock",Equity,1.753512,PANW
+QQQ,INTC,INTCIntel Corp,Equity,1.371718,INTC
+QQQ,AMGN,AMGNAmgen Inc,Equity,1.256049,AMGN
+QQQ,NFLX,NFLXNetFlix Inc,Equity,1.223912,NFLX
+QQQ,TXN,TXNTexas Instruments Incorporated,Equity,1.207205,TXN
+QQQ,CRWD,"CRWDCrowdStrike Holdings, Inc. Class A Common Stock",Equity,1.176825,CRWD
+QQQ,AMAT,AMATApplied Materials Inc,Equity,1.154456,AMAT
+QQQ,LIN,LINLinde PLC,Equity,1.150948,LIN
+QQQ,LRCX,LRCXLam Research Corp,Equity,1.092536,LRCX
+QQQ,GILD,GILDGilead Sciences Inc,Equity,1.029108,GILD
+QQQ,PEP,"PEPPepsiCo, Inc.",Equity,0.907127,PEP
+QQQ,KLAC,KLACKLA Corporation Common Stock,Equity,0.872226,KLAC
+QQQ,SHOP,SHOPShopify Inc,Equity,0.865738,SHOP
+QQQ,TMUS,"TMUST-Mobile US, Inc.",Equity,0.848434,TMUS
+QQQ,QCOM,QCOMQualcomm Inc,Equity,0.786675,QCOM
+QQQ,ADI,"ADIAnalog Devices, Inc.",Equity,0.78107,ADI
+QQQ,ISRG,ISRGIntuitive Surgical Inc.,Equity,0.684829,ISRG
+QQQ,APP,APPApplovin Corporation Class A Common Stock,Equity,0.653904,APP
+QQQ,VRTX,VRTXVertex Pharmaceuticals Inc,Equity,0.651464,VRTX
+QQQ,MRVL,"MRVLMarvell Technology, Inc. Common Stock",Equity,0.623726,MRVL
+QQQ,FTNT,"FTNTFortinet, Inc.",Equity,0.616141,FTNT
+QQQ,ADP,ADPAutomatic Data Processing,Equity,0.615818,ADP
+QQQ,SBUX,SBUXStarbucks Corp,Equity,0.581967,SBUX
+QQQ,ASML,ASMLASML Holding NV,Cash,0.574431,ASML
+QQQ,STX,STXSeagate Technology Holdings PLC,Equity,0.560319,STX
+QQQ,BKNG,BKNGBooking Holdings Inc. Common Stock,Equity,0.558044,BKNG
+QQQ,MAR,MARMarriott International Class A Common Stock,Equity,0.539196,MAR
+QQQ,WDC,WDCWestern Digital Corp.,Equity,0.524509,WDC
+QQQ,REGN,REGNRegeneron Pharmaceuticals Inc,Equity,0.513182,REGN
+QQQ,SNDK,SNDKSandisk Corporation Common Stock,Equity,0.490303,SNDK
+QQQ,MRNA,"MRNAModerna, Inc. Common Stock",Equity,0.466926,MRNA
+QQQ,CMCSA,CMCSAComcast Corp,Equity,0.455718,CMCSA
+QQQ,CSX,CSXCSX Corporation,Equity,0.438857,CSX
+QQQ,CTAS,CTASCintas Corp,Equity,0.432963,CTAS
+QQQ,SNPS,SNPSSynopsys Inc,Equity,0.415367,SNPS
+QQQ,MNST,MNSTMonster Beverage Corporation,Equity,0.41038,MNST
+QQQ,MDLZ,"MDLZMondelez International, Inc. Class A",Equity,0.408602,MDLZ
+QQQ,CEG,CEGConstellation Energy Corporation Common Stock,Equity,0.404764,CEG
+QQQ,CDNS,CDNSCadence Design Systems,Equity,0.401198,CDNS
+QQQ,ADBE,ADBEAdobe Inc.,Equity,0.397345,ADBE
+QQQ,ABNB,"ABNBAirbnb, Inc. Class A Common Stock",Equity,0.378367,ABNB
+QQQ,INTU,INTUIntuit Inc,Equity,0.374343,INTU
+QQQ,ORLY,"ORLYO'Reilly Automotive, Inc.",Equity,0.360493,ORLY
+QQQ,HON,"HONHoneywell International, Inc.",Equity,0.352758,HON
+QQQ,MELI,"MELIMercado Libre, Inc",Equity,0.352721,MELI
+QQQ,DASH,"DASHDoorDash, Inc. Class A Common Stock",Equity,0.333488,DASH
+QQQ,AEP,"AEPAmerican Electric Power Company, Inc.",Equity,0.33094,AEP
+QQQ,ARM,ARMArm Holdings plc American Depositary Shares,Cash,0.325053,ARM
+QQQ,NXPI,NXPINXP Semiconductors NV,Equity,0.311695,NXPI
+QQQ,MPWR,"MPWRMonolithic Power Systems, Inc.",Equity,0.310484,MPWR
+QQQ,ROST,ROSTRoss Stores Inc,Equity,0.299264,ROST
+QQQ,FAST,FASTFastenal Co,Equity,0.29062,FAST
+QQQ,PDD,PDDPDD Holdings Inc. American Depositary Shares,Cash,0.286225,PDD
+QQQ,DDOG,"DDOGDatadog, Inc. Class A Common Stock",Equity,0.286194,DDOG
+QQQ,PCAR,PCARPaccar Inc,Equity,0.275309,PCAR
+QQQ,IDXX,IDXXIdexx Laboratories Inc,Equity,0.273132,IDXX
+QQQ,CCEP,CCEPCoca-Cola Europacific Partners PLC,Equity,0.254273,CCEP
+QQQ,HONA,HONAHoneywell Aerospace Inc. Common Stock,Equity,0.253995,HONA
+QQQ,FANG,"FANGDiamondback Energy, Inc.",Equity,0.247651,FANG
+QQQ,LITE,LITELumentum Holdings Inc. Common Stock,Equity,0.242869,LITE
+QQQ,XEL,"XELXcel Energy, Inc.",Equity,0.238414,XEL
+QQQ,ADSK,ADSKAutodesk Inc,Equity,0.2365,ADSK
+QQQ,PYPL,"PYPLPayPal Holdings, Inc. Common Stock",Equity,0.229272,PYPL
+QQQ,ROP,"ROPRoper Technologies, Inc. Common Stock",Equity,0.228996,ROP
+QQQ,BKR,BKRBaker Hughes Company,Equity,0.227235,BKR
+QQQ,EXC,EXCExelon Corporation,Equity,0.226881,EXC
+QQQ,KDP,KDPKeurig Dr Pepper Inc.,Equity,0.220631,KDP
+QQQ,FER,FERFerrovial NV,Equity,0.211007,FER
+QQQ,TTWO,TTWOTake-Two Interactive Software Inc,Equity,0.206865,TTWO
+QQQ,TRI,TRIThomson Reuters Corp,Equity,0.196419,TRI
+QQQ,PAYX,PAYXPaychex Inc,Equity,0.196371,PAYX
+QQQ,GEHC,GEHCGE HealthCare Technologies Inc. Common Stock,Equity,0.172269,GEHC
+QQQ,ODFL,ODFLOld Dominion Freight Line,Equity,0.171749,ODFL
+QQQ,,CME E-Mini NASDAQ 100 Index FutureNQZ62026-12,Derivative,0.166643,
+QQQ,RKLB,RKLBRocket Lab Corporation Common Stock,Equity,0.166204,RKLB
+QQQ,TER,"TERTeradyne, Inc. Common Stock",Equity,0.162066,TER
+QQQ,WDAY,"WDAYWorkday, Inc. Class A Common Stock",Equity,0.159752,WDAY
+QQQ,AXON,"AXONAxon Enterprise, Inc. Common Stock",Equity,0.153398,AXON
+QQQ,ALAB,"ALABAstera Labs, Inc. Common Stock",Equity,0.152579,ALAB
+QQQ,MCHP,MCHPMicrochip Technology Inc,Equity,0.152184,MCHP
+QQQ,CPRT,CPRTCopart Inc,Equity,0.144931,CPRT
+QQQ,DXCM,"DXCMDexCom, Inc.",Equity,0.140667,DXCM
+QQQ,USD,USDProShares Ultra Semiconductors,Cash,0.130621,USD
+QQQ,MSTR,MSTRStrategy Inc Common Stock Class A,Equity,0.114928,MSTR
+QQQ,ALNY,"ALNYAlnylam Pharmaceuticals, Inc.",Equity,0.113808,ALNY
+QQQ,NBIS,NBISNebius Group NV,Equity,0.105464,NBIS
+QQQ,CRWV,"CRWVCoreWeave, Inc. Class A Common Stock",Equity,0.098815,CRWV
+QQQ,,CASH COLLATERAL,Cash,0.029257,
+QQQ,,CASH &amp; EQUIVALENTSEUR,Cash,0.002658,
+QQQ,,CONTRA FUTURE FUTURE DEC 18 262026-12,Cash,-0.166643,

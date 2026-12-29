@@ -1,0 +1,16 @@
+{
+  "repository": "virgiliojr94/book-to-skill",
+  "commit": "ef3421a7a25f858c45e86119afc33eaba158de8e",
+  "version": "2.2.0",
+  "license": "MIT",
+  "files": {
+    "GENERATION.md": "70200da64af3c8df44e9fe3ae9e88a530cfa1b95",
+    "LICENSE.md": "b000bdffeaa2b2576273fbf2c9b848b34859ceae",
+    "pyproject.toml": "3e28d6da7fee0294898d73c9362934a2b8d7ea22",
+    "SKILL.md": "31acd29f04f7fa99e23730ec878728d972dde44a",
+    "book_to_skill/sanitize.py": "c7eb8aaf1fa7fab56d3e761239ab00a2e1559c45",
+    "book_to_skill/parsers/epub.py": "ed0f97f520a584f6ad8f72124bad155e3781c557",
+    "book_to_skill/parsers/html.py": "99c94131c29b7ef5ea1c2f9581a30c0bce6ec63a",
+    "book_to_skill/parsers/text.py": "f015bb13f4e97ff0d276e3bf9027e80865c99abe"
+  }
+}

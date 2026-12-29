@@ -1,0 +1,25 @@
+04_企业财务/MPWR.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001280452.json	40108f7c8e34dc73f41152eed82cd4326c115ed44b56dc1f1c2411018f7f6608
+04_企业财务/KLAC.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000319201.json	8ea6c6f7736584ef70736dfcaea371bcad8d442708a590ad93332f13cff9125f
+04_企业财务/LRCX.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000707549.json	46289dd93caeb9cf61ad8a0884f51999549c8179f17ad7b0ef9bdadfe9aff626
+04_企业财务/MRVL.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json	c27d48e6c5ded6b8dc1194e893c96061d3dca964f87f7e5227f276a504e2c6fa
+04_企业财务/ON.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001097864.json	034ea39734b6dc0a8ec0d32e5356e54cb827a07e5c6fde67aca515c39a0b6881
+04_企业财务/MCHP.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000827054.json	c6af8d449e954a6864ce1f968885d311f2cb2fd8c30558aa00dd28843e7cbc57
+04_企业财务/COST.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json	e0cc414720f9520adb0923bc4e49b1b023236faed6245a4c10ac50b161ebf32a
+04_企业财务/NFLX.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json	fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61
+04_企业财务/CSCO.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json	b3d819b7b4a3677b36c3e3ee385d868aac6730501150dba541c542de17af7250
+04_企业财务/PLTR.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json	2065b0809667e777bd4d328054beef84f271da4ec2f29481765a63009f19f7f8
+04_企业财务/PEP.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000077476.json	a764921d09591614e55f734fd3e5f3532319c68fab9d691c61c17fc03b8a396b
+04_企业财务/ADBE.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json	86a5689aa9aa7b0f9e95be21b48b0305376e014c8dbf3b8bb3b4b131f1b6a0c4
+04_企业财务/INTU.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json	15b91e0ad3c1ed3fcf9b161bde1db511f93a8ca5fc4dfd1dcbb4488f22198886
+04_企业财务/ISRG.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json	d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d
+04_企业财务/TMUS.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0001283699.json	37c19bd2a568588477360bbc93987a1e5e1f50a132c6e52c556c4003a0d60bc4
+04_企业财务/AMGN.json	https://data.sec.gov/api/xbrl/companyfacts/CIK0000318154.json	fc0346d9b99fb7e42d6d7a4c1f2c674c89a41002ee7c7bc3656e980b3d8d0c75
+03_基金持仓/SOXX.json	https://data.sec.gov/submissions/CIK0001100663.json	99d02880bd1c2a64a0c0351391c68062dc3b85867ddd2c548af963a992cc9315
+03_基金持仓/QQQ.json	https://data.sec.gov/submissions/CIK0001067839.json	27c6534d2d0cf7e0f70ccea8507a2ebf9adb0610a33d69cf24b7b31b2edc6be8
+06_宏观经济/INDPRO.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO	The read operation timed out
+06_宏观经济/AWHMAN.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=AWHMAN	The read operation timed out
+06_宏观经济/USSLIND.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=USSLIND	The read operation timed out
+06_宏观经济/NEWORDER.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=NEWORDER	The read operation timed out
+06_宏观经济/DRTSCILM.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM	The read operation timed out
+06_宏观经济/IPG3344S.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPG3344S	The read operation timed out
+06_宏观经济/NFCI.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI	The read operation timed out

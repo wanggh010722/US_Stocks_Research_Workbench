@@ -1,0 +1,5 @@
+VIX3M.json	https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX3M?period1=0&period2=1797033600&interval=1d&events=div%2Csplits	2026-12-13 11:40:37.243916	03ac3ac6bbe0fc2f0dfe353399c5251a942c5c991c9005ce1970c616a758bcff
+VXN.json	https://query1.finance.yahoo.com/v8/finance/chart/%5EVXN?period1=0&period2=1797033600&interval=1d&events=div%2Csplits	2026-12-13 11:40:37.722582	c6b10d93d21d6c7aaa803c7470eaf249a527bb0130403ae6a6ea75bed94a8835
+VIX9D.json	https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX9D?period1=0&period2=1797033600&interval=1d&events=div%2Csplits	2026-12-13 11:40:37.775608	863a0c057ee3371da431f3fa74f8bd3f8e92ec87e4881e55c05b26442cd6bcb3
+SKEW.json	https://query1.finance.yahoo.com/v8/finance/chart/%5ESKEW?period1=946684800&period2=1797033600&interval=1d&events=div%2Csplits	2026-12-13 11:40:49.483864	95901d2551b0fb615a345235eaa1c8932bb7cda431e446b1cce12830f3bc7a03
+VIX.json	https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=946684800&period2=1797033600&interval=1d&events=div%2Csplits	2026-12-13 11:40:49.878381	3871d904e161fb5dd6d3d17c2a81ebd2a3ef468823f2e3c750a51a4898a0c04e

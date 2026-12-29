@@ -1,0 +1,12 @@
+{
+  "local_html": "图像有缺失",
+  "duplicate": true,
+  "inline_images": 1,
+  "unsafe_markup_removed": true,
+  "link_fallback": true,
+  "public_html": [
+    "可离线阅读",
+    1,
+    0
+  ]
+}

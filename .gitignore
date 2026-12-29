@@ -1,0 +1,31 @@
+# Node.js 依赖（跨平台不入库，复现时在 工作台/frontend 下执行 npm ci 恢复）
+工作台/frontend/node_modules/
+
+# Python 字节码与测试缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本机虚拟环境
+.venv/
+venv/
+
+# 环境变量与密钥文件
+.env
+*.env
+credentials.env
+
+# 操作系统与 Office 临时锁文件
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# 本机明文备份与恢复输出目录
+工作台/本机维护/

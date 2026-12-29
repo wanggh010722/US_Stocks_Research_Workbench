@@ -1,0 +1,22 @@
+{
+  "epub": [
+    15,
+    14,
+    1384
+  ],
+  "pdf": [
+    null,
+    2,
+    12018
+  ],
+  "files": [
+    "chapters/ch0002.md",
+    "SKILL.md",
+    "glossary.md",
+    "patterns.md",
+    "cheatsheet.md",
+    "manifest.json"
+  ],
+  "engine": "---\r\nname: book-d81b",
+  "stale_rejected": true
+}

@@ -1,0 +1,24 @@
+{
+  "boards": {
+    "00": 12,
+    "01": 18,
+    "02": 10,
+    "03": 3,
+    "04": 8
+  },
+  "questions": {
+    "已检验": 96,
+    "部分完成": 39,
+    "受阻": 37,
+    "需历史报价或预期授权": 6,
+    "待到期": 1
+  },
+  "local_images": 51,
+  "web_tables": 306,
+  "series_tables": 131,
+  "browser": "Edge 159.0.4402.78",
+  "word": "51 files byte matched, os.startfile mocked",
+  "external_requests": 0,
+  "originals": "2c1185a1a4d696610ff6895e5ab8a088a23156b185fc25e38e2a940603e38db9",
+  "checked": "2026-12-28T09:14:33.676685+08:00"
+}

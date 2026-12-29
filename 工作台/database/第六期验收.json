@@ -1,0 +1,17 @@
+{
+  "index": 2230,
+  "cold_seconds": 1.199,
+  "avg_query_ms": 19.98,
+  "pages": 1,
+  "template": "SimSun, native table, approved content identical",
+  "notes": 1,
+  "draft": true,
+  "browser": true,
+  "blocked": "cross-origin, traversal, tampered ZIP, unapproved Word",
+  "mobile": "390 px, 7 views",
+  "external_requests": 0,
+  "full_restore": 1124,
+  "bytes": 163910276,
+  "checked": "2026-12-28T09:16:03+08:00",
+  "originals": "2c1185a1a4d696610ff6895e5ab8a088a23156b185fc25e38e2a940603e38db9"
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "全部输入为教学假设；百分比字段以小数表示；非公司预测或实证回测",
+  "depreciation": {
+    "unit": "万元",
+    "cost": 600,
+    "residual": 0,
+    "assumptions": "新资产全年直线折旧；不考虑税款和其他变化；不是存量资产估计变更公式",
+    "years": [
+      4,
+      6
+    ],
+    "expense": [
+      150.0,
+      100.0
+    ],
+    "pretax_profit_difference": 50.0,
+    "purchase_cash_both_cases": 600
+  },
+  "eps": {
+    "net_income_yi_yuan": 10,
+    "weighted_diluted_shares_yi": [
+      10,
+      9.8
+    ],
+    "formula": "EPS=净利润/加权平均稀释股数",
+    "eps_yuan": [
+      1.0,
+      1.0204081632653061
+    ],
+    "eps_growth": 0.020408163265306145
+  },
+  "cash_flow": {
+    "unit": "亿元",
+    "operating_cash": 120,
+    "cash_capex": 50,
+    "assumed_one_time_delayed_payment": 20,
+    "formula": "简化FCF=CFO-现金资本支出；情景值再减一次延迟付款贡献",
+    "simplified_fcf": 70,
+    "timing_adjusted_scenario": 50
+  },
+  "refinancing": {
+    "unit": "亿元/年",
+    "debt_balance_yi_yuan": 100,
+    "old_rate": 0.03,
+    "new_rate": 0.06,
+    "assumptions": "全额按新利率续借，余额不变，不考虑套保、税款和手续费",
+    "formula": "新增年利息=债务余额*(新利率-旧利率)",
+    "incremental_interest": 3.0
+  },
+  "daily_leverage": {
+    "assumptions": "无费用、无融资成本、每日精确三倍；非实际ETF业绩",
+    "formula": "累计收益=各日(1+倍数*日收益)连乘-1",
+    "paths": [
+      {
+        "returns": [
+          0.1,
+          -0.09090909090909091
+        ],
+        "index": 0.0,
+        "ideal_3x": -0.05454545454545445,
+        "three_times_index": 0.0
+      },
+      {
+        "returns": [
+          0.1,
+          0.1
+        ],
+        "index": 0.2100000000000002,
+        "ideal_3x": 0.6900000000000002,
+        "three_times_index": 0.6300000000000006
+      }
+    ]
+  },
+  "multiple_testing": {
+    "tests": 20,
+    "false_positive_rate_each": 0.05,
+    "assumptions": "检验相互独立且零假设均成立；真实策略通常不满足独立假设",
+    "formula": "至少一次误报=1-(1-每次误报率)^检验次数",
+    "at_least_one_false_positive": 0.6415140775914581,
+    "limit": "不是任何实际策略的PBO估计"
+  }
+}

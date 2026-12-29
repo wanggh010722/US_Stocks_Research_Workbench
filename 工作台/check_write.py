@@ -1,0 +1,55 @@
+from playwright.sync_api import expect
+from personal import Vault
+def editing(p,nav,button,restart,shot,root):
+    nav('drafts')
+    button('新建草稿')
+    title=p.locator('[aria-label="草稿标题"]')
+    area=p.locator('[aria-label="草稿正文"]')
+    title.fill('回购与股本变化')
+    p.locator('.draftTags').fill('现金流 核对')
+    text='## 从股数变化查起\n\n回购金额与净股数变化需要分别核对。\n\n| 检查项 | 所需资料 |\n| --- | --- |\n| 期末股数 | 股东权益变动表 |\n| 净发行 | 年度报告 |'
+    area.fill(text)
+    expect(p.locator('.editor article table')).to_be_visible()
+    expect(p.locator('[role="status"]')).to_have_text('已保存 · 第 2 版',timeout=11000)
+    shot('写作')
+    area.fill('补充资料')
+    button('保存')
+    expect(p.locator('[role="status"]')).to_have_text('已保存 · 第 3 版')
+    restart()
+    expect(area).to_have_value('补充资料')
+    p.once('dialog',lambda d:d.accept())
+    p.select_option('[aria-label="恢复正文版本"]','2')
+    expect(area).to_have_value(text)
+    p.keyboard.press('Control+s')
+    expect(p.locator('[role="status"]')).to_have_text('已保存 · 第 4 版')
+    d=next(x for x in Vault(root).listing() if x['kind']=='草稿')
+    assert Vault(root).read(d['id'],'original')[0].decode().replace('\r\n','\n')==text
+    try:
+        Vault(root).update('draft',dict(id=d['id'],revision=2,text='冲突'))
+        raise AssertionError('未阻止版本冲突')
+    except ValueError:
+        pass
+    nav('inbox')
+    button('全选本页')
+    p.locator('[placeholder="批量添加标签"]').fill('研究 研究 测试')
+    button('添加标签')
+    expect(p.locator('.pentry .chip')).to_have_count(10)
+    button('全选本页')
+    button('完成整理')
+    expect(p.locator('.pentry')).to_have_count(0)
+    nav('articles')
+    p.select_option('[aria-label="筛选标签"]','研究')
+    expect(p.locator('.pentry')).to_have_count(3)
+    p.locator('.pentry a').filter(has_text='资本开支').click()
+    button('整理资料')
+    p.locator('input[name="title"]').fill('资本开支与利润')
+    p.select_option('[name="kind"]','文章')
+    button('保存修改')
+    expect(p.locator('main h1')).to_have_text('资本开支与利润')
+    restart()
+    expect(p.locator('main h1')).to_have_text('资本开支与利润')
+    p.set_viewport_size({'width':390,'height':844})
+    shot('窄屏')
+    assert len(Vault(root).docs)==6
+    print('W11-W12 PASS')
+
